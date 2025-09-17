@@ -1,0 +1,9 @@
+projetos = ["website", "jogos", "analise de dados", "automacao", None]
+
+
+for projeto in projetos:
+    if projeto is not None:
+        print("Projeto:", projeto)
+    else:
+        print("Projeto não definido.")
+        
